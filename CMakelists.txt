@@ -1,0 +1,12 @@
+cmake_minimum_required(VERSION 3.24)
+project(Traveler)
+
+add_library(Traveler STATIC)
+
+add_subdirectory(src)
+
+target_include_directories(Traveler PUBLIC include)
+
+# Libraries
+find_package(SDL3 REQUIRED)
+target_link_libraries(Traveler SDL3::SDL3)
